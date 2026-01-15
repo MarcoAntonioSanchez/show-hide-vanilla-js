@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./main.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="main-wrapper">
+      <div>
+        <label for="checkbox1" onclick="toggleChecks(event)">
+          Checkbox 1
+          <input type="radio" name="checkboxes" id="checkbox1" checked />
+        </label>
+        <label for="checkbox2">
+          Checkbox 2
+          <input
+            type="radio"
+            name="checkboxes"
+            id="checkbox2"
+            onclick="toggleChecks(event)"
+          />
+        </label>
+        <label for="checkbox3">
+          Checkbox 3
+          <input
+            type="radio"
+            name="checkboxes"
+            id="checkbox3"
+            onclick="toggleChecks(event)"
+          />
+        </label>
+      </div>
+      <div class="show" id="show1">
+        <strong>1:</strong>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia
+        placeat aut reiciendis maiores doloremque vitae repudiandae cum omnis,
+        optio, repellat pariatur voluptates eligendi sequi eaque consequuntur
+        harum veniam quisquam tempora.
+      </div>
+      <div class="hide" id="show2">
+        <strong>2:</strong>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia
+        placeat aut reiciendis maiores doloremque vitae repudiandae cum omnis,
+        optio, repellat pariatur voluptates eligendi sequi eaque consequuntur
+        harum veniam quisquam tempora.
+      </div>
+      <div class="hide" id="show3">
+        <strong>3:</strong>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia
+        placeat aut reiciendis maiores doloremque vitae repudiandae cum omnis,
+        optio, repellat pariatur voluptates eligendi sequi eaque consequuntur
+        harum veniam quisquam tempora.
+      </div>
+      <div class="hide" id="show4">
+        <strong>4:</strong>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia
+        placeat aut reiciendis maiores doloremque vitae repudiandae cum omnis,
+        optio, repellat pariatur voluptates eligendi sequi eaque consequuntur
+        harum veniam quisquam tempora.
+      </div>
+    </div>
+
+    <!-- FLEXBOX -->
+    <div class="main">
+      <!-- NO FLEXBOX -->
+      <div class="left">
+        <label for="">Sleccione fecha</label>
+        <!-- FLEXBOX -->
+        <div class="options">
+          <label for="">
+            <span>Lunes a viernes</span>
+            <input type="radio" name="fecha" id="fecha1" style="width: 100%" />
+          </label>
+          <label for="">
+            <input type="radio" name="fecha" id="fecha2" />
+          </label>
+        </div>
+      </div>
+      <div class="right">
+        <label for="">Sleccione fecha</label>
+        <div class="options">
+          <label for="" class="hide">
+            Lunes a viernes
+            <input type="radio" name="fecha" id="fecha1" />
+          </label>
+          <label for="" class="hide">
+            Sabados y Domingos
+            <input type="radio" name="fecha" id="fecha2" />
+          </label>
+        </div>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
